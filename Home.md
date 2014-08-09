@@ -1,0 +1,1 @@
+Welcome to the wiki for the Fantasy Football Legacy League (FFLL). Here you can find the rules for the league and other useful tools to help you build and coach a winning team this season.
