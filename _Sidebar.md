@@ -1,1 +1,1 @@
-[Feat Weeks](../Feat-Weeks)
+[Feat Weeks](Feat-Weeks)
