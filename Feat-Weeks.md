@@ -1,0 +1,17 @@
+Every week, owners can earn prizes for accomplishing the specific "feat" for that given week. The list of available feats for the season are below, in no particular order:
+
+1. Quarterback Award - Most fantasy points by a starting QB
+2. Running Back Award - Most fantasy points by a starting RB
+3. Wide Receiver Award - Most fantasy points by a starting WR
+4. Tight End Award - Most fantasy points by a starting TE
+5. Kicker Award - Most fantasy points by a starting K
+6. Defensive Back Award - Most fantasy points by a starting DB
+7. Defensive Lineman Award - Most fantasy points by a starting DL
+8. Linebacker Award - Most fantasy points by a starting LB
+9. Domination - Winning team with the largest margin of victory
+10. Close Call - Winning team with the smallest margin of victory
+11. Winningest Loser - Most fantasy points by a losing team
+12. Overpowered - Most fantasy points by a winning team
+13. Bench Mob - Most fantasy points by a team's bench
+
+Before the first game of the regular season occurs -- but after the draft -- the commissioner randomly assigns the Feat Weeks for the season. Tiebreakers are decided by the team with more points that week. Prizes are as detailed on the Prizes page.
