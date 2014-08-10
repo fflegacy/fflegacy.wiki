@@ -11,19 +11,19 @@ The four teams that do not make the playoffs in the previous year will enter a l
 
 Once the first four positions are determined, the rest are chosen in the reverse order of the playoff standings, with the regular season record working as a tie-breaker (i.e. the worse record gets a higher pick).
 
-Starting with the third round, the draft will once again be a snake draft, with the order determined randomly.
+Starting with the third round, the draft will once again be a snake draft, with the order determined by the second round.
 
 ### Example
 
-|        | Round 1 | Round 2 | Round 3 | Round 4 |
-|--------|---------|---------|---------|---------|
-| Team A | 10      | 10      | 2       | 9       |
-| Team B | 9       | 9       | 5       | 6       |
-| Team C | 8       | 8       | 1       | 10      |
-| Team D | 7       | 7       | 3       | 8       |
-| Team E | 6       | 6       | 9       | 2       |
-| Team F | 5       | 5       | 10      | 1       |
-| Team G | 3       | 3       | 8       | 3       |
-| Team H | 4       | 4       | 6       | 5       |
-| Team I | 1       | 1       | 7       | 4       |
-| Team J | 2       | 2       | 4       | 7       |
+| Prev. Season. Standing | Round 1 | Round 2 | Round 3 | Round 4 | Round 5 | Round 6 |
+|------------------------|---------|---------|---------|---------|---------|---------|
+| Team A                 | 10      | 10      | 1       | 10      | 1       | 10      |
+| Team B                 | 9       | 9       | 2       | 9       | 2       | 9       |
+| Team C                 | 8       | 8       | 3       | 8       | 3       | 8       |
+| Team D                 | 7       | 7       | 4       | 7       | 4       | 7       |
+| Team E                 | 6       | 6       | 5       | 6       | 5       | 6       |
+| Team F                 | 5       | 5       | 6       | 5       | 6       | 5       |
+| Team G                 | 3       | 3       | 8       | 3       | 8       | 3       |
+| Team H                 | 4       | 4       | 7       | 4       | 7       | 4       |
+| Team I                 | 1       | 1       | 10      | 1       | 10      | 1       |
+| Team J                 | 2       | 2       | 9       | 2       | 9       | 2       |
