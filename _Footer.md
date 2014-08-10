@@ -1,0 +1,1 @@
+This is part of the official rulebook of the Fantasy Football Legacy League (FFLL).
