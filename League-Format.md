@@ -1,0 +1,3 @@
+The League is comprised of two 5-team divisions. The regular season lasts 13 weeks, during which time each team will play other teams in its division twice, and one of the teams in the opposite division once.
+
+At the end of the regular season, 3 weeks of playoff matches commence. The division winners will grab the 1st and 2nd seeds in the playoffs, earning themselves a 1st-week playoff bye. The other four playoff teams will be seeded from the overall league standings. All of this is handled automatically by Yahoo.
