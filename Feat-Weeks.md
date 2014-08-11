@@ -1,4 +1,4 @@
-Every week, owners can earn prizes for accomplishing the specific "feat" for that given week. The list of available feats for the season are below, in no particular order:
+Every week, owners can earn [prizes](Prizes) for accomplishing the specific "feat" for that given week. The list of available feats for the season are below, in no particular order:
 
 1. Quarterback Award - Most fantasy points by a starting QB
 2. Running Back Award - Most fantasy points by a starting RB
