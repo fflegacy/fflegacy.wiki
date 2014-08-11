@@ -53,7 +53,7 @@ In summary, this is a PPR IDP league. This is due to the following roster positi
 |--------------|--------|
 | FG 0-39 Yds  | 3      |
 | FG 40-49 Yds | 4      |
-| Field Goal   | 6      |
+| Field Goal   | 5      |
 | PAT          | 1      |
 
 ### Defensive Players
@@ -62,11 +62,11 @@ In summary, this is a PPR IDP league. This is due to the following roster positi
 | Tackle Solo      | 1.5    |
 | Tackle Assist    | 1      |
 | Sack             | 3      |
-| Interception     | 5      |
+| Interception     | 3      |
 | Fumble Force     | 2      |
 | Fumble Recovery  | 2      |
 | Defensive TD     | 6      |
 | Safety           | 3      |
-| Pass Defended    | 2      |
+| Pass Defended    | 1.5    |
 | Block Kick       | 2      |
 | Tackles for Loss | 3      |
