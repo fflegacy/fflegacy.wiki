@@ -1,3 +1,6 @@
 [Home](Home)
+* [League Format](League-Format)
+* [Rosters & Scoring](Rosters-and-Scoring)
 * [Draft Order](Draft-Order)
+* [Trades](Trades)
 * [Feat Weeks](Feat-Weeks)
