@@ -14,12 +14,9 @@ Once the first four positions are determined, the rest are chosen in the reverse
 
 Starting with the third round, the draft will once again be a snake draft, with the order determined by the second round.
 
-#### Role of Keepers
+#### Keepers
 
-Keepers "occupy" the round they were originally drafted in. If the draft pick for that round has been traded away, then you have two options:
-* Your keeper player can "occupy" an earlier draft round instead e.g. 2nd round pick instead of 3rd.
-** Under these circumstances, the keeper is still valued at the round they were originally drafted in.
-* You can try trading to regain the corresponding draft round pick. Please see the [trading rules](Trades) regarding draft picks.
+For picks that have been "occupied" by keepers, the keeper will automatically be selected and the round will continue. See the [keepers page](Keepers) for more details.
 
 ### Example
 
