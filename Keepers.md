@@ -1,6 +1,6 @@
-During the off-season before next year's draft, each owner can elect to keep up to three different players, each for a maximum of three years.
+During the off-season before next year's draft, each owner can elect to keep up to three different players.
 
-Each year, keepers "occupy" the draft pick one round earlier than the previous year's round they were drafted in. Some examples:
+Keepers "occupy" the draft pick one round earlier than the previous year's round they were drafted in. Some examples:
 * A player is drafted in Round 6 of last year and you elect to keep him, so he occupies Round 5 for your draft this year
 * A player was originally drafted in Round 3 two years ago by another player, but was traded to you this year. If you elect to keep him, he occupies Round 1.
 
