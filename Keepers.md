@@ -9,7 +9,7 @@ As such, players who occupy Round 1 of the previous year cannot be kept.
 FA/WW players and players drafted after the 8th round are treated as if they were drafted in Round 8 when calculating keeper costs.
 
 If the draft pick for that round has been traded away or is already occupied, then you have two options:
-* Your keeper player can "occupy" an earlier draft round instead e.g. 2nd round pick instead of 3rd.
+* Your keeper player can occupy an earlier draft round instead e.g. 2nd round when only 3rd round is required.
 ** Under these circumstances, the keeper is still valued based on the round they were originally drafted in.
 * You can try trading to regain the corresponding draft round pick. Please see the [trading rules](Trades) regarding draft picks.
 
