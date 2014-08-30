@@ -53,7 +53,7 @@ In summary, this is a PPR IDP league. This is due to the following roster positi
 |--------------|--------|
 | FG 0-39 Yds  | 3      |
 | FG 40-49 Yds | 4      |
-| Field Goal   | 5      |
+| FG 50+ Yds   | 5      |
 | PAT          | 1      |
 
 ### Defensive Players
