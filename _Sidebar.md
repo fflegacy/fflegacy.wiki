@@ -7,4 +7,4 @@
   * [Trades](Trades)
 * [Prizes](Prizes)
   * [Feat Weeks](Feat-Weeks)
-* [Decision](Decisions)
+* [Decisions](Decisions)
