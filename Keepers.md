@@ -14,3 +14,12 @@ If the draft pick for that round has been traded away or is already occupied, th
 * You can try trading to regain the corresponding draft round pick. Please see the [trading rules](Trades) regarding draft picks.
 
 A player loses their "keeper cost baseline" once they re-enter the draft pool.
+
+### TL;DR
+
+```
+if (player is drafted in round n AND n < 12)
+  keeper status = n
+else
+  keeper status = 12
+```
