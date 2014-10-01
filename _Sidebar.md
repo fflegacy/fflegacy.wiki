@@ -1,6 +1,7 @@
 [Home](Home)
 * [League Format](League-Format)
   * [Rosters & Scoring](Rosters-and-Scoring)
+  * [Waivers](Waivers)
   * [Scheduling](Scheduling)
   * [Draft Order](Draft-Order)
   * [Keepers](Keepers)
