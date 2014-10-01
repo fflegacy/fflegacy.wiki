@@ -1,31 +1,31 @@
-**Update**
-Here are the weeks for the 2014 season.
+#### Update
+Here are the weeks for the 2014 season:
 
-Week 1: Defensive Back Award - Most fantasy points by a starting DB
+**Week 1:** Defensive Back Award - Most fantasy points by a starting DB
 
-Week 2: Running Back Award - Most fantasy points by a starting RB
+**Week 2:** Running Back Award - Most fantasy points by a starting RB
 
-Week 3: Kicker Award - Most fantasy points by a starting K
+**Week 3:** Kicker Award - Most fantasy points by a starting K
 
-Week 4: Bench Mob - Most fantasy points by a team's bench
+**Week 4:** Bench Mob - Most fantasy points by a team's bench
 
-Week 5: Close Call - Winning team with the smallest margin of victory
+**Week 5:** Close Call - Winning team with the smallest margin of victory
 
-Week 6: Wide Receiver Award - Most fantasy points by a starting WR
+**Week 6:** Wide Receiver Award - Most fantasy points by a starting WR
 
-Week 7: Overpowered - Most fantasy points by a winning team
+**Week 7:** Overpowered - Most fantasy points by a winning team
 
-Week 8: Defensive Lineman Award - Most fantasy points by a starting DL
+**Week 8:** Defensive Lineman Award - Most fantasy points by a starting DL
 
-Week 9: Domination - Winning team with the largest margin of victory
+**Week 9:** Domination - Winning team with the largest margin of victory
 
-Week 10: Tight End Award - Most fantasy points by a starting TE
+**Week 10:** Tight End Award - Most fantasy points by a starting TE
 
-Week 11: Winningest Loser - Most fantasy points by a losing team
+**Week 11:** Winningest Loser - Most fantasy points by a losing team
 
-Week 12: Linebacker Award - Most fantasy points by a starting LB
+**Week 12:** Linebacker Award - Most fantasy points by a starting LB
 
-Week 13: Quarterback Award - Most fantasy points by a starting QB
+**Week 13:** Quarterback Award - Most fantasy points by a starting QB
 
 ---
 
