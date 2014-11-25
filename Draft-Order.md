@@ -1,4 +1,4 @@
-The first draft will be a snake draft with the order determined randomly by Yahoo.
+The 2014 draft will be a snake draft with the order determined randomly by Yahoo.
 
 ## Subsequent Drafts
 
