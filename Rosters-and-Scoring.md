@@ -61,7 +61,7 @@ In summary, this is a PPR IDP league. This is due to the following roster positi
 |------------------|--------|
 | Tackle Solo      | 1.5    |
 | Tackle Assist    | 1      |
-| Sack             | 5      |
+| Sack             | 3      |
 | Interception     | 6      |
 | Fumble Force     | 4      |
 | Fumble Recovery  | 4      |
