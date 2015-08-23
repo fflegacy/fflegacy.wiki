@@ -1,4 +1,35 @@
 #### Update
+
+Here are the weeks for the 2015 season:
+
+**Week 1:** Domination - Winning team with the largest margin of victory
+
+**Week 2:** Defensive Back Award - Most fantasy points by a starting DB
+
+**Week 3:** Defensive Lineman Award - Most fantasy points by a starting DL
+
+**Week 4:** Bench Mob - Most fantasy points by a team's bench
+
+**Week 5:** Linebacker Award - Most fantasy points by a starting LB
+
+**Week 6:** Overpowered - Most fantasy points by a winning team
+
+**Week 7:** Running Back Award - Most fantasy points by a starting RB
+
+**Week 8:** Close Call - Winning team with the smallest margin of victory
+
+**Week 9:** Quarterback Award - Most fantasy points by a starting QB
+
+**Week 10:** Wide Receiver Award - Most fantasy points by a starting WR
+
+**Week 11:** Kicker Award - Most fantasy points by a starting K
+
+**Week 12:** Tight End Award - Most fantasy points by a starting TE
+
+**Week 13:** Winningest Loser - Most fantasy points by a losing team
+
+---
+
 Here are the weeks for the 2014 season:
 
 **Week 1:** Defensive Back Award - Most fantasy points by a starting DB
