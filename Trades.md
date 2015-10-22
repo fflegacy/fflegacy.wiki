@@ -5,4 +5,4 @@ Trading is an integral part of any fantasy league. In the FFLL we have the follo
 * During the off-season, players cannot be traded.
 * Managers have two (2) days to veto a pending trade.
 * Trades are overturned when at least four (4) managers veto the trade.
-* **November 14, 2014** is the last day to trade for the 2014-2015 season.
+* **November 13, 2015** is the last day to trade for the 2015-2016 season.
