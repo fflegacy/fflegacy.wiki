@@ -1,5 +1,35 @@
 #### Update
 
+Here are the weeks for the 2016 season:
+
+**Week 1:** Quarterback Award - Most fantasy points by a starting QB
+
+**Week 2:** Tight End Award - Most fantasy points by a starting TE
+
+**Week 3:** Linebacker Award - Most fantasy points by a starting LB
+
+**Week 4:** Defensive Back Award - Most fantasy points by a starting DB
+
+**Week 5:** Defensive Lineman Award - Most fantasy points by a starting DL
+
+**Week 6:** Kicker Award - Most fantasy points by a starting K
+
+**Week 7:** Running Back Award - Most fantasy points by a starting RB
+
+**Week 8:** Biggest Screwup - Highest number of fumbles, interceptions, and missed extra points among starting players
+
+**Week 9:** Close Call - Winning team with the smallest margin of victory
+
+**Week 10:** Domination - Winning team with the largest margin of victory
+
+**Week 11:** Wide Receiver Award - Most fantasy points by a starting WR
+
+**Week 12:** Overpowered - Most fantasy points by a winning team
+
+**Week 13:** Winningest Loser - Most fantasy points by a losing team
+
+---
+
 Here are the weeks for the 2015 season:
 
 **Week 1:** Domination - Winning team with the largest margin of victory
@@ -74,6 +104,6 @@ Every week, owners can earn [prizes](Prizes) for accomplishing the specific "fea
 10. Close Call - Winning team with the smallest margin of victory
 11. Winningest Loser - Most fantasy points by a losing team
 12. Overpowered - Most fantasy points by a winning team
-13. Bench Mob - Most fantasy points by a team's bench
+13. Biggest Screwup - Highest number of fumbles, interceptions, and missed extra points among starting players
 
 Before the first game of the regular season occurs -- but after the draft -- the commissioner randomly assigns the Feat Weeks for the season. Tiebreakers are decided by the team with more points that week. Prizes are as detailed on the Prizes page.
