@@ -1,5 +1,35 @@
 #### Update
 
+Here are the weeks for the 2017 season:
+
+**Week 1:** Running Back Award - Most fantasy points by a starting RB
+
+**Week 2:** Defensive Back Award - Most fantasy points by a starting DB
+
+**Week 3:** Biggest Screwup - Highest number of fumbles, interceptions, and missed extra points among starting players
+
+**Week 4:** Defensive Lineman Award - Most fantasy points by a starting DL
+
+**Week 5:** Close Call - Winning team with the smallest margin of victory
+
+**Week 6:** Overpowered - Most fantasy points by a winning team
+
+**Week 7:** Tight End Award - Most fantasy points by a starting TE
+
+**Week 8:** Wide Receiver Award - Most fantasy points by a starting WR
+
+**Week 9:** Winningest Loser - Most fantasy points by a losing team
+
+**Week 10:** Quarterback Award - Most fantasy points by a starting QB
+
+**Week 11:** Kicker Award - Most fantasy points by a starting K
+
+**Week 12:** Domination - Winning team with the largest margin of victory
+
+**Week 13:** Linebacker Award - Most fantasy points by a starting LB
+
+---
+
 Here are the weeks for the 2016 season:
 
 **Week 1:** Quarterback Award - Most fantasy points by a starting QB
