@@ -12,7 +12,7 @@ Here are the weeks for the 2018 season:
 
 **Week 5:** Tight End Award - Most fantasy points by a starting TE
 
-**Week 6:** Phoning It In - Least fantasy points by a winning team
+**Week 6:** Phoning It In - Fewest fantasy points by a winning team
 
 **Week 7:** Defensive Back Award - Most fantasy points by a starting DB
 
@@ -164,6 +164,6 @@ Every week, owners can earn [prizes](Prizes) for accomplishing the specific "fea
 10. Close Call - Winning team with the smallest margin of victory
 11. Winningest Loser - Most fantasy points by a losing team
 12. Overpowered - Most fantasy points by a winning team
-13. Phoning It In - Least fantasy points by a winning team
+13. Phoning It In - Fewest fantasy points by a winning team
 
 Before the first game of the regular season occurs -- but after the draft -- the commissioner randomly assigns the Feat Weeks for the season. Tiebreakers are decided by the team with more points that week. Prizes are as detailed on the Prizes page.
