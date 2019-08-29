@@ -1,5 +1,35 @@
 #### Update
 
+Here are the weeks for the 2019 season:
+
+**Week 1:** Overpowered - Most fantasy points by a winning team
+
+**Week 2:** Tight End Award - Most fantasy points by a starting TE
+
+**Week 3:** Close Call - Winning team with the smallest margin of victory
+
+**Week 4:** Running Back Award - Most fantasy points by a starting RB
+
+**Week 5:** Winningest Loser - Most fantasy points by a losing team
+
+**Week 6:** Linebacker Award - Most fantasy points by a starting LB
+
+**Week 7:** Phoning It In - Fewest fantasy points by a winning team
+
+**Week 8:** Wide Receiver Award - Most fantasy points by a starting WR
+
+**Week 9:** Defensive Back Award - Most fantasy points by a starting DB
+
+**Week 10:** Domination - Winning team with the largest margin of victory
+
+**Week 11:** Quarterback Award - Most fantasy points by a starting QB
+
+**Week 12:** Defensive Lineman Award - Most fantasy points by a starting DL
+
+**Week 13:** Kicker Award - Most fantasy points by a starting K
+
+---
+
 Here are the weeks for the 2018 season:
 
 **Week 1:** Kicker Award - Most fantasy points by a starting K
