@@ -1,5 +1,35 @@
 #### Update
 
+Here are the weeks for the 2021 season:
+
+**Week 1:** Tight End Award - Most fantasy points by a starting TE
+
+**Week 2:** Defensive Back Award - Most fantasy points by a starting DB
+
+**Week 3:** Winningest Loser - Most fantasy points by a losing team
+
+**Week 4:** Defensive Lineman Award - Most fantasy points by a starting DL
+
+**Week 5:** Phoning It In - Fewest fantasy points by a winning team
+
+**Week 6:** Overpowered - Most fantasy points by a winning team
+
+**Week 7:** Close Call - Winning team with the smallest margin of victory
+
+**Week 8:** Domination - Winning team with the largest margin of victory
+
+**Week 9:** Linebacker Award - Most fantasy points by a starting LB
+
+**Week 10:** Running Back Award - Most fantasy points by a starting RB
+
+**Week 11:** Kicker Award - Most fantasy points by a starting K
+
+**Week 12:** Wide Receiver Award - Most fantasy points by a starting WR
+
+**Week 13:** Quarterback Award - Most fantasy points by a starting QB
+
+---
+
 Here are the weeks for the 2020 season:
 
 **Week 1:** Quarterback Award - Most fantasy points by a starting QB
