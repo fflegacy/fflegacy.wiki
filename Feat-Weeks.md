@@ -3,17 +3,29 @@
 Here are the weeks for the 2022 season:
 
 Week 1: Phoning It In - Fewest fantasy points by a winning team
+
 Week 2: Overpowered - Most fantasy points by a winning team
+
 Week 3: Running Back Award - Most fantasy points by a starting RB
+
 Week 4: Defensive Back Award - Most fantasy points by a starting DB
+
 Week 5: Defensive Lineman Award - Most fantasy points by a starting DL
+
 Week 6: Quarterback Award - Most fantasy points by a starting QB
+
 Week 7: Close Call - Winning team with the smallest margin of victory
+
 Week 8: Winningest Loser - Most fantasy points by a losing team
+
 Week 9: Wide Receiver Award - Most fantasy points by a starting WR
+
 Week 10: Tight End Award - Most fantasy points by a starting TE
+
 Week 11: Kicker Award - Most fantasy points by a starting K
+
 Week 12: Domination - Winning team with the largest margin of victory
+
 Week 13: Linebacker Award - Most fantasy points by a starting LB
 
 ---
